@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Bazaar",
+    "slug": "bazaar-et",
+    "version": "1.0.0",
+    "icon": "./assets/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#033D14"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "et.bazaar.app",
+      "buildNumber": "1",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Bazaar needs camera access to take product photos.",
+        "NSPhotoLibraryUsageDescription": "Bazaar needs photo library access to upload product images.",
+        "NSFaceIDUsageDescription": "Use Face ID to log in quickly and securely."
+      }
+    },
+    "android": {
+      "package": "et.bazaar.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#033D14"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Bazaar needs access to your photos to upload product images.",
+          "cameraPermission": "Bazaar needs camera access to take product photos."
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "scheme": "bazaar"
+    ,
+    "updates": {
+      "enabled": false,
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}
