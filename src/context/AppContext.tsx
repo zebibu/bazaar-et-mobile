@@ -21,12 +21,7 @@ const USE_SUPABASE_AUTH =
   && !!process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY;
 const USE_MOCK_AUTH =
   FORCE_MOCK_DATA
-  || (
-    typeof __DEV__ !== 'undefined'
-    && __DEV__
-    && !process.env.EXPO_PUBLIC_API_URL
-    && !USE_SUPABASE_AUTH
-  );
+  || (!process.env.EXPO_PUBLIC_API_URL && !USE_SUPABASE_AUTH);
 const MOCK_PASSWORD = 'demo123';
 
 function makeMockToken(email: string) {
